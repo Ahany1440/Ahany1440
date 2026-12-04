@@ -250,7 +250,7 @@ const alts = {
   feed: `Latest repositories and the language split across ${feed.total} public repos.`,
   tools: 'Tools: Python, C++, C, JavaScript, SQL, React, FastAPI, HTML, CSS, Firebase, Supabase, Linux, Git, ESP32, sockets.',
 };
-const order = ['title', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'feed', 'tools'];
+const order = ['title', 'feed', 'tools'];
 const img = k => `<img src="assets/${k === 'feed' ? feed.file : k === 'title' ? 'title2.svg' : k + '.svg'}" width="100%" align="top" alt="${alts[k]}"/>`;
 const tag = k => (links[k] ? `<a href="${links[k].startsWith('http') ? links[k] : U + links[k]}">${img(k)}</a>` : img(k));
 const gif = `<div align="center"><img src="assets/footer.gif" width="420" alt="Game of Thrones GIF"/></div>`;
